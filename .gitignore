@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.venv/
+env/
+venv/
+
+# DBT artifacts and logs
+target/
+dbt_modules/
+logs/
+compiled/
+
+# Python packaging
+*.egg
+*.egg-info/
+dist/
+build/
+*.wheel
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code settings
+.vscode/
+
+# Data / raw files (optional, if you want to exclude big raw datasets)
+data/raw/
+data/interim/
+data/processed/
+
+# Ignore database dumps (optional)
+*.sql
+*.db
+
+# Ignore pyenv/poetry
+.python-version
+poetry.lock

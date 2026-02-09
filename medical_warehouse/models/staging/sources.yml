@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    database: medical_telegram      # your DB name
+    schema: public                  # your schema
+    tables:
+      - name: telegram_messages
